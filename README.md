@@ -1,6 +1,6 @@
-# Scan2Print – Hilfe und Datenschutz
+# Scanvil – Hilfe und Datenschutz
 
-Support-Seite und Datenschutzerklärung der iPhone-App Scan2Print.
+Support-Seite und Datenschutzerklärung der iPhone-App Scanvil.
 
-- Hilfe und Kontakt: https://skiener.github.io/scan2print/
-- Datenschutzerklärung: https://skiener.github.io/scan2print/datenschutz.html
+- Hilfe und Kontakt: https://skiener.github.io/scanvil/
+- Datenschutzerklärung: https://skiener.github.io/scanvil/datenschutz.html
